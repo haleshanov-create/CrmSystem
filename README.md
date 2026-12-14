@@ -1,4 +1,4 @@
-[readme.md](https://github.com/user-attachments/files/36311247/readme.md)
+
 # MyCRM
 
 Веб-ориентированная CRM-система для малого бизнеса и межкорпоративного взаимодействия (B2B), разработанная на **PHP (7.1+)**, **MySQL / MariaDB**, **HTML5**, **CSS3** и **Vanilla JavaScript** без тяжёлых фреймворков и этапов сборки.
