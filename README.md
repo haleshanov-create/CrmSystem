@@ -72,15 +72,15 @@
 
 | Главный дашборд (Тёмная тема) | Канбан-воронка продаж |
 | :---: | :---: |
-| ![Дашборд](docs/screenshots/dashboard.png) | ![Воронка сделок](docs/screenshots/deals_kanban.png) |
+| ![Дашборд](dashboard.png) | ![Воронка сделок](voronka.png) |
 
 | Аналитика и прогноз выручки | B2B-модуль: Каталог и профиль компании |
 | :---: | :---: |
-| ![Аналитика](docs/screenshots/analytics.png) | ![Компания](docs/screenshots/company_profile.png) |
+| ![Аналитика](analytics.png) | ![Компания](company.png) |
 
 | Документация REST API (Swagger UI) | Адаптивная мобильная версия |
 | :---: | :---: |
-| ![Swagger UI](docs/screenshots/swagger.png) | ![Мобильная версия](docs/screenshots/mobile.png) |
+| ![Swagger UI](swagger.png) | ![Мобильная версия](adaptivnost.jpeg) |
 
 ---
 
